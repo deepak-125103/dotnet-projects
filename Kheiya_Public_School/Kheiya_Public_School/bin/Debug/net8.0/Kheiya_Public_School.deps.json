@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Kheiya_Public_School/1.0.0": {
+        "runtime": {
+          "Kheiya_Public_School.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Kheiya_Public_School/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Velvet_Brew.Pages.CreateOrderPage"
+             Title="CreateOrderPage"
+             BackgroundColor="#F5F5F5">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <!-- Header -->
+        <HorizontalStackLayout Padding="20">
+            
+            <Border BackgroundColor="White"
+                    WidthRequest="35"
+                    HeightRequest="35">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="18"/>
+                </Border.StrokeShape>
+
+                <Image Source="backbg.png"
+                       HeightRequest="16"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"/>
+            </Border>
+        </HorizontalStackLayout>
+
+        <!-- Content -->
+            <ScrollView Grid.Row="1">
+                <VerticalStackLayout Padding="20" Spacing="20">
+
+                    <!-- Title -->
+                    <Label Text="YOUR ORDER"
+                           FontAttributes="Bold"
+                           FontSize="18"/>
+
+                    <!-- ORDER LIST-->
+                    <CollectionView ItemsSource="{Binding Orders}">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Border Padding=" 10"
+                                        Margin="0,5">
+                                    <Border.StrokeShape>
+                                        <RoundRectangle CornerRadius="15"/>
+                                    </Border.StrokeShape>
+
+                                    <Grid ColumnDefinitions="80,*,Auto">
+                                        <!--Image-->
+                                        <Border WidthRequest="70"
+                                                HeightRequest="70">
+                                            <Border.StrokeShape>
+                                                <RoundRectangle CornerRadius="12"/>
+                                            </Border.StrokeShape>
+
+                                            <Image Source="{Binding Image}"
+                                                   Aspect="AspectFill"/>
+                                        </Border>
+
+                                        <!-- Name + Price -->
+
+                                        <VerticalStackLayout Grid.Column="1"
+                                                             Margin="10,0">
+                                            <Label Text="{Binding Name}"
+                                                   FontAttributes="Bold"/>
+
+
+                                            <Label Text="{Binding Price}"
+                                                   FontAttributes="Bold"/>
+                                        </VerticalStackLayout>
+
+                                        <!--Quantity-->
+                                        <HorizontalStackLayout Grid.Column="2"
+                                                               VerticalOptions="Center">
+                                            <Border BackgroundColor="Black"
+                                                    WidthRequest="25"
+                                                    HeightRequest="25">
+
+                                                <Border.StrokeShape>
+                                                    <RoundRectangle CornerRadius="12"/>
+                                                </Border.StrokeShape>
+
+                                                <Label Text="-"
+                                                        HorizontalOptions="Center"
+                                                        VerticalOptions="Center"
+                                                        TextColor="White"
+                                                        />
+
+                                            </Border>
+
+                                            <Label Text="{Binding Quntity}"
+                                                   Margin="8,0"
+                                                   VerticalOptions="Center"/>
+
+                                            <Border BackgroundColor="Gray"
+                                                    WidthRequest="25"
+                                                    HeightRequest="25">
+                                                <Border.StrokeShape>
+                                                    <RoundRectangle CornerRadius="12"/>
+                                                </Border.StrokeShape>
+
+                                                <Label Text="+"
+                                                       TextColor="White"
+                                                       HorizontalOptions="Center"
+                                                       VerticalOptions="Center"/>
+                                            </Border>
+                                        </HorizontalStackLayout>
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+
+                    <!-- Adress -->
+                    <HorizontalStackLayout>
+                        <Image Source="locationicon.png"/>
+                        <Label Text="Ukraine, Ivano-Frackivsk, Konovaltsya 132"/>
+                    </HorizontalStackLayout>
+
+                    <!-- Payment -->
+                    <Label Text="Payment method: "
+                           FontAttributes="Bold"/>
+
+                <Border BackgroundColor="White"
+        Padding="15">
+
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="10"/>
+                    </Border.StrokeShape>
+
+                    <Grid ColumnDefinitions="*,Auto">
+                        <Label Text="ApplePay"
+                               Grid.Column="0" />
+                        <Image Source="downarrow.png"
+                               Grid.Column="1" />
+                    </Grid>
+                    
+                </Border>
+
+                <!-- Total -->
+
+                    <Label Text="Total: 14$"
+                           HorizontalOptions="End"
+                           FontAttributes="Bold"/>
+
+                </VerticalStackLayout>
+            </ScrollView>
+        
+        <!-- Bottom Button-->
+
+        <Button  Grid.Row="2"
+                 Text="Create Order"
+                 HeightRequest="60"
+                 BackgroundColor="Black"
+                 TextColor="White"
+                 Margin="20"
+                 CornerRadius="30"/>
+
+    </Grid>
+    
+</ContentPage>

@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\.net\\Inventory_Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|a:\\.net\\inventory_management\\inventory_management\\models\\vendormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|solutionrelative:inventory_management\\models\\vendormodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|a:\\.net\\inventory_management\\inventory_management\\models\\employeeissuemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|solutionrelative:inventory_management\\models\\employeeissuemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|a:\\.net\\inventory_management\\inventory_management\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|solutionrelative:inventory_management\\models\\employeemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|a:\\.net\\inventory_management\\inventory_management\\models\\issueditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|solutionrelative:inventory_management\\models\\issueditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|a:\\.net\\inventory_management\\inventory_management\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|solutionrelative:inventory_management\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|a:\\.net\\inventory_management\\inventory_management\\models\\purchaseordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|solutionrelative:inventory_management\\models\\purchaseordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|a:\\.net\\inventory_management\\inventory_management\\models\\purchaserequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7D0E44A-5773-4CFE-7609-F8BC9CB8E406}|Inventory_Management\\Inventory_Management.csproj|solutionrelative:inventory_management\\models\\purchaserequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "Inventory_Management\\Models\\ProductModel.cs",
+              "ToolTip": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\ProductModel.cs",
+              "RelativeToolTip": "Inventory_Management\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T19:49:54.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IssuedItem.cs",
+              "DocumentMoniker": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\IssuedItem.cs",
+              "RelativeDocumentMoniker": "Inventory_Management\\Models\\IssuedItem.cs",
+              "ToolTip": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\IssuedItem.cs",
+              "RelativeToolTip": "Inventory_Management\\Models\\IssuedItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T18:26:37.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeModel.cs",
+              "DocumentMoniker": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\EmployeeModel.cs",
+              "RelativeDocumentMoniker": "Inventory_Management\\Models\\EmployeeModel.cs",
+              "ToolTip": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\EmployeeModel.cs",
+              "RelativeToolTip": "Inventory_Management\\Models\\EmployeeModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T19:44:40.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeIssueModel.cs",
+              "DocumentMoniker": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\EmployeeIssueModel.cs",
+              "RelativeDocumentMoniker": "Inventory_Management\\Models\\EmployeeIssueModel.cs",
+              "ToolTip": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\EmployeeIssueModel.cs",
+              "RelativeToolTip": "Inventory_Management\\Models\\EmployeeIssueModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T18:26:25.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VendorModel.cs",
+              "DocumentMoniker": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\VendorModel.cs",
+              "RelativeDocumentMoniker": "Inventory_Management\\Models\\VendorModel.cs",
+              "ToolTip": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\VendorModel.cs",
+              "RelativeToolTip": "Inventory_Management\\Models\\VendorModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T19:50:43.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PurchaseOrderModel.cs",
+              "DocumentMoniker": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\PurchaseOrderModel.cs",
+              "RelativeDocumentMoniker": "Inventory_Management\\Models\\PurchaseOrderModel.cs",
+              "ToolTip": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\PurchaseOrderModel.cs",
+              "RelativeToolTip": "Inventory_Management\\Models\\PurchaseOrderModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T19:48:34.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PurchaseRequestModel.cs",
+              "DocumentMoniker": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\PurchaseRequestModel.cs",
+              "RelativeDocumentMoniker": "Inventory_Management\\Models\\PurchaseRequestModel.cs",
+              "ToolTip": "A:\\.net\\Inventory_Management\\Inventory_Management\\Models\\PurchaseRequestModel.cs",
+              "RelativeToolTip": "Inventory_Management\\Models\\PurchaseRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T19:42:30.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

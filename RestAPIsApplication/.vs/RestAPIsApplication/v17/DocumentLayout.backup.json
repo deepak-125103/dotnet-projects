@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\RestAPIsApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\repos\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\repos\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\repos\\interface\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\repos\\interface\\idepartmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\repos\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\repos\\employeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\repos\\employeedataresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\repos\\employeedataresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\repos\\interface\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\repos\\interface\\iemployeerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\restapisapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\restapisapplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\model\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\model\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\model\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\model\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\migrations\\20260206074519_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\migrations\\20260206074519_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|d:\\.net\\restapisapplication\\restapisapplication\\model\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAF93E45-5745-4586-8F44-D26C7B3162B1}|RestAPIsApplication\\RestAPIsApplication.csproj|solutionrelative:restapisapplication\\model\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DepartmentRepo.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\DepartmentRepo.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Repos\\DepartmentRepo.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\DepartmentRepo.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Repos\\DepartmentRepo.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAYwD8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T19:40:52.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDepartmentRepo.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\Interface\\IDepartmentRepo.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Repos\\Interface\\IDepartmentRepo.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\Interface\\IDepartmentRepo.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Repos\\Interface\\IDepartmentRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T19:16:12.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeDataresult.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\EmployeeDataresult.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Repos\\EmployeeDataresult.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\EmployeeDataresult.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Repos\\EmployeeDataresult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T12:03:44.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeRepo.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\EmployeeRepo.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Repos\\EmployeeRepo.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\EmployeeRepo.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Repos\\EmployeeRepo.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwGUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:48:44.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeRepo.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\Interface\\IEmployeeRepo.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Repos\\Interface\\IEmployeeRepo.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Repos\\Interface\\IEmployeeRepo.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Repos\\Interface\\IEmployeeRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:44:41.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RestAPIsApplication.csproj",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\RestAPIsApplication.csproj",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\RestAPIsApplication.csproj",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\RestAPIsApplication.csproj",
+              "RelativeToolTip": "RestAPIsApplication\\RestAPIsApplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-06T11:43:42.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Model\\AppDbContext.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\AppDbContext.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Model\\AppDbContext.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T06:59:36.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260206074519_initial.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Migrations\\20260206074519_initial.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Migrations\\20260206074519_initial.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Migrations\\20260206074519_initial.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Migrations\\20260206074519_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T07:45:19.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\appsettings.json",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\appsettings.json",
+              "RelativeToolTip": "RestAPIsApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-06T07:22:07.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\Gender.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Model\\Gender.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\Gender.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Model\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T06:35:41.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\Department.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Model\\Department.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\Department.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Model\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T06:34:06.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "RestAPIsApplication\\Model\\Employee.cs",
+              "ToolTip": "D:\\.net\\RestAPIsApplication\\RestAPIsApplication\\Model\\Employee.cs",
+              "RelativeToolTip": "RestAPIsApplication\\Model\\Employee.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T06:28:31.167Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

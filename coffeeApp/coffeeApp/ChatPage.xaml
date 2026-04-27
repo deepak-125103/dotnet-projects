@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="coffeeApp.ChatPage"
+             Title="ChatPage">
+
+
+    <CollectionView ItemsSource ="{Binding Messages}">
+        <CollectionView.ItemTemplate>
+            <DataTemplate>
+                <Frame Padding="10"
+                       Margin="10"
+                       CornerRadius="15"
+                       BackgroundColor="LightGrey"
+                       HorizontalOptions="Start"
+                       MaximumWidthRequest="250">
+                    
+                    <Label Text="{Binding Text}"/>
+                </Frame>
+            </DataTemplate>
+        </CollectionView.ItemTemplate>
+    </CollectionView>
+</ContentPage>

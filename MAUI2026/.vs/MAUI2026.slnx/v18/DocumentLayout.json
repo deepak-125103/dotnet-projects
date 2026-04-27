@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\.net\\MAUI2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74873A7E-D82A-723A-EF16-E2A4E6ED8675}|MAUI2026\\MAUI2026.csproj|a:\\.net\\maui2026\\maui2026\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{74873A7E-D82A-723A-EF16-E2A4E6ED8675}|MAUI2026\\MAUI2026.csproj|solutionrelative:maui2026\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74873A7E-D82A-723A-EF16-E2A4E6ED8675}|MAUI2026\\MAUI2026.csproj|a:\\.net\\maui2026\\maui2026\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74873A7E-D82A-723A-EF16-E2A4E6ED8675}|MAUI2026\\MAUI2026.csproj|solutionrelative:maui2026\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "A:\\.net\\MAUI2026\\MAUI2026\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "MAUI2026\\Pages\\RegisterPage.xaml",
+              "ToolTip": "A:\\.net\\MAUI2026\\MAUI2026\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "MAUI2026\\Pages\\RegisterPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-07T09:17:39.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "A:\\.net\\MAUI2026\\MAUI2026\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MAUI2026\\Models\\User.cs",
+              "ToolTip": "A:\\.net\\MAUI2026\\MAUI2026\\Models\\User.cs",
+              "RelativeToolTip": "MAUI2026\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T09:04:34.573Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

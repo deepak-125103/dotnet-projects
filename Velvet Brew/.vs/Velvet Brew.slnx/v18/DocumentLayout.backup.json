@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\.net\\Velvet Brew\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|a:\\.net\\velvet brew\\velvet brew\\pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|solutionrelative:velvet brew\\pages\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|a:\\.net\\velvet brew\\velvet brew\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|solutionrelative:velvet brew\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|a:\\.net\\velvet brew\\velvet brew\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|solutionrelative:velvet brew\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|a:\\.net\\velvet brew\\velvet brew\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|solutionrelative:velvet brew\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|a:\\.net\\velvet brew\\velvet brew\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|solutionrelative:velvet brew\\pages\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|a:\\.net\\velvet brew\\velvet brew\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|solutionrelative:velvet brew\\models\\fooditem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|a:\\.net\\velvet brew\\velvet brew\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51DB5D3C-5C9A-5ED1-CF76-114FF59E6223}|Velvet Brew\\Velvet Brew.csproj|solutionrelative:velvet brew\\services\\productservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "A:\\.net\\Velvet Brew\\Velvet Brew\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Velvet Brew\\AppShell.xaml.cs",
+              "ToolTip": "A:\\.net\\Velvet Brew\\Velvet Brew\\AppShell.xaml.cs",
+              "RelativeToolTip": "Velvet Brew\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:57:14.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "A:\\.net\\Velvet Brew\\Velvet Brew\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Velvet Brew\\App.xaml.cs",
+              "ToolTip": "A:\\.net\\Velvet Brew\\Velvet Brew\\App.xaml.cs",
+              "RelativeToolTip": "Velvet Brew\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:33:46.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FoodItem.cs",
+              "DocumentMoniker": "A:\\.net\\Velvet Brew\\Velvet Brew\\Models\\FoodItem.cs",
+              "RelativeDocumentMoniker": "Velvet Brew\\Models\\FoodItem.cs",
+              "ToolTip": "A:\\.net\\Velvet Brew\\Velvet Brew\\Models\\FoodItem.cs",
+              "RelativeToolTip": "Velvet Brew\\Models\\FoodItem.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:32:35.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "A:\\.net\\Velvet Brew\\Velvet Brew\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Velvet Brew\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "A:\\.net\\Velvet Brew\\Velvet Brew\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "Velvet Brew\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:32:15.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "A:\\.net\\Velvet Brew\\Velvet Brew\\Pages\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "Velvet Brew\\Pages\\HomePage.xaml.cs",
+              "ToolTip": "A:\\.net\\Velvet Brew\\Velvet Brew\\Pages\\HomePage.xaml.cs",
+              "RelativeToolTip": "Velvet Brew\\Pages\\HomePage.xaml.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAqwFUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:30:08.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductServices.cs",
+              "DocumentMoniker": "A:\\.net\\Velvet Brew\\Velvet Brew\\Services\\ProductServices.cs",
+              "RelativeDocumentMoniker": "Velvet Brew\\Services\\ProductServices.cs",
+              "ToolTip": "A:\\.net\\Velvet Brew\\Velvet Brew\\Services\\ProductServices.cs",
+              "RelativeToolTip": "Velvet Brew\\Services\\ProductServices.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAQwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T06:17:10.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "A:\\.net\\Velvet Brew\\Velvet Brew\\Pages\\HomePage.xaml",
+              "RelativeDocumentMoniker": "Velvet Brew\\Pages\\HomePage.xaml",
+              "ToolTip": "A:\\.net\\Velvet Brew\\Velvet Brew\\Pages\\HomePage.xaml",
+              "RelativeToolTip": "Velvet Brew\\Pages\\HomePage.xaml",
+              "ViewState": "AgIAAH0BAAAAAAAAAADwv5gBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T07:20:00.966Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+﻿@model Country
+@{
+	ViewData["Title"] = "Location Index";
+}
+<a asp-action="AddLocation" class="btn btn-success mb-3">
+	Add Location
+</a>
+
+<h2>Select Location</h2>
+<form>
+	<label>Country </label>
+	<select id="country" class="form-control">
+		<option value="">Select Country</option>
+		@foreach (var c in ViewBag.Countries)
+		{
+			<option value="@c.Id">@c.Name</option>	
+		}
+	</select>
+	<br />
+
+	<label>State</label>
+	<select id="state" class="form-control">
+		<option value="">Select State</option>
+	</select>
+	<br />
+
+	
+	<label>District</label>
+	<select id="district" class="form-control">
+		<option value="">Select District</option>
+	</select>
+	<br />
+	
+	<label>City</label>
+	<select id="city" class="form-control">
+		<option value="">Select City</option>
+	</select>
+</form>

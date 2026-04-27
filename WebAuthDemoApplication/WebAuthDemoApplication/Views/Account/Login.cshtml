@@ -1,0 +1,23 @@
+﻿@using WebAuthDemoApplication.Models.ViewModels
+@model LoginViewModel
+@{
+	ViewData["Titile"] = "Login In";
+}
+<form asp-action = "Login" method="post">
+    <div asp-validation-summary="All"></div>
+
+    <label asp-for="Email"></label>
+    <input asp-for="Email" />
+    <span asp-validation-for="Email"></span>
+    <label asp-for="Password"></label>
+    <input asp-for="Password" />
+    <span asp-validation-for="Password"></span>
+    <label>
+        <input asp-for="RememberMe" /> Remember Me
+    </label>
+    <button type="submit">Login</button>
+
+</form>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

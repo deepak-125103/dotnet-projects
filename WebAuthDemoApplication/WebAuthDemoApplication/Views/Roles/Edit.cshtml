@@ -1,0 +1,11 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model IdentityRole
+
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+    <div asp-validation-summary="All"></div>
+    <label>Role Name</label>
+    <input name="name" value="@Model.Name" />
+    <button type="submit">Update</button>
+</form>

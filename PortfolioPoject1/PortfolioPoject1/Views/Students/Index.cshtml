@@ -1,0 +1,40 @@
+﻿@model List<Students>
+
+@{
+	
+    Layout = "~/Views/Shared/_StudentLayout.cshtml";
+}
+
+
+<h2 class="mb-3">Student List</h2>
+
+<a asp-controller="Student" asp-action="Create">Create New Student</a>
+@if (Model != null && Model.Count > 0)
+{ 
+    <table class="table table-bordered table-striped table-hover">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var student in Model)
+            {
+                <tr>
+                    <td>@student.Id</td>
+                    <td>@student.Name</td>
+                    <td>@student.Age</td>
+                    <td><a asp-controller="Student" asp-action="Details" asp-route-id="@student.Id">Details</a></td>
+                    <td><a asp-controller="Studnet" asp-action="Search" asp-route-name="@student.Name" asp-route-age="@student.Age">Search</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No students available.</p>
+}

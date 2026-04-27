@@ -1,0 +1,7 @@
+A:\.net\ConsoleProject1\ConsoleProject1\bin\Debug\ConsoleProject1.exe.config
+A:\.net\ConsoleProject1\ConsoleProject1\bin\Debug\ConsoleProject1.exe
+A:\.net\ConsoleProject1\ConsoleProject1\bin\Debug\ConsoleProject1.pdb
+A:\.net\ConsoleProject1\ConsoleProject1\obj\Debug\ConsoleProject1.csproj.AssemblyReference.cache
+A:\.net\ConsoleProject1\ConsoleProject1\obj\Debug\ConsoleProject1.csproj.CoreCompileInputs.cache
+A:\.net\ConsoleProject1\ConsoleProject1\obj\Debug\ConsoleProject1.exe
+A:\.net\ConsoleProject1\ConsoleProject1\obj\Debug\ConsoleProject1.pdb

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MyMauiApplication.Pages.LoginPage"
+             Title="LoginPage"
+             Shell.BackgroundColor="LightPink"
+             BackgroundColor="LightPink"
+             >
+    <Grid>
+        <Frame Grid.Row="1" HeightRequest="250" WidthRequest="300" VerticalOptions="Start" BorderColor="DeepPink">
+            <VerticalStackLayout>
+
+                <Label HorizontalOptions="Center" FontAttributes="Bold" FontSize="25">
+                    <Label.FormattedText>
+                        <FormattedString>
+                            <Span Text ="Star" TextColor="DeepPink" FontAttributes="Bold"/>
+                            <Span Text =" Mall"  TextColor="YellowGreen" FontAttributes="Bold"/>
+                        </FormattedString>
+                    </Label.FormattedText>
+                </Label>
+                <Image Source="studentimage.jpg" Aspect="AspectFill" WidthRequest="150"/>
+            </VerticalStackLayout>
+        </Frame>
+        <Frame Grid.Row="2">
+            <VerticalStackLayout>
+                <VerticalStackLayout>
+                    
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </Frame>
+        
+    </Grid>
+    
+    
+</ContentPage>

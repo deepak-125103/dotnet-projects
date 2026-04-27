@@ -1,0 +1,20 @@
+﻿@model Country
+{
+	@ViewData["Title"] = "Edit Country";
+}
+<h2>Edit Country</h2>
+<form asp-action="CountryEdit" method="post">
+	<input type="hidden" asp-for="Id" />
+	
+	<div class="form-group">
+		<label>Country Name</label>
+		<input asp-for="Name" class="form-control"/>
+		<span asp-validation-for="Name" class=" text-danger"></span>
+	</div>
+	<button type="submit" class="btn btn-primary mt-2">
+		Update
+	</button>
+	<a asp-action="Index" class="btn btn-secondary mt-2">
+		Back
+	</a>
+</form>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "MyPortfolio\\MyPortfolio.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DpPortfolio.PortfolioDashboard\\DpPortfolio.PortfolioDashboard.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

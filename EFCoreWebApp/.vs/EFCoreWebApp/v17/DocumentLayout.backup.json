@@ -1,0 +1,124 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\EFCoreWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|d:\\.net\\efcorewebapp\\efcorewebapp\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|solutionrelative:efcorewebapp\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|d:\\.net\\efcorewebapp\\efcorewebapp\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|solutionrelative:efcorewebapp\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|d:\\.net\\efcorewebapp\\efcorewebapp\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|solutionrelative:efcorewebapp\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|d:\\.net\\efcorewebapp\\efcorewebapp\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|solutionrelative:efcorewebapp\\views\\students\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|d:\\.net\\efcorewebapp\\efcorewebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|solutionrelative:efcorewebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|d:\\.net\\efcorewebapp\\efcorewebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BC3A68FD-DB8C-4ED2-914A-A77224205349}|EFCoreWebApp\\EFCoreWebApp.csproj|solutionrelative:efcorewebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EFCoreWebApp\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "EFCoreWebApp\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T18:14:59.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "EFCoreWebApp\\Views\\Students\\Create.cshtml",
+              "ToolTip": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "EFCoreWebApp\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T18:10:19.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Views\\Students\\Details.cshtml",
+              "RelativeDocumentMoniker": "EFCoreWebApp\\Views\\Students\\Details.cshtml",
+              "ToolTip": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Views\\Students\\Details.cshtml",
+              "RelativeToolTip": "EFCoreWebApp\\Views\\Students\\Details.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T17:54:51.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "EFCoreWebApp\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Controllers\\StudentsController.cs*",
+              "RelativeToolTip": "EFCoreWebApp\\Controllers\\StudentsController.cs*",
+              "ViewState": "AgIAAD8AAAAAAAAAAADwv04AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T04:16:50.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "EFCoreWebApp\\Program.cs",
+              "ToolTip": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\Program.cs",
+              "RelativeToolTip": "EFCoreWebApp\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwB8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T07:55:32.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "EFCoreWebApp\\appsettings.json",
+              "ToolTip": "D:\\.net\\EFCoreWebApp\\EFCoreWebApp\\appsettings.json",
+              "RelativeToolTip": "EFCoreWebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAADqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-31T04:36:47.908Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

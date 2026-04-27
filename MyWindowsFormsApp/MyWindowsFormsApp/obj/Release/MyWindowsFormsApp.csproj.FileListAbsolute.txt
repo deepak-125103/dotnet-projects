@@ -1,0 +1,9 @@
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\bin\Release\MyWindowsFormsApp.exe.config
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\bin\Release\MyWindowsFormsApp.exe
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\bin\Release\MyWindowsFormsApp.pdb
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\obj\Release\MyWindowsFormsApp.csproj.AssemblyReference.cache
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\obj\Release\MyWindowsFormsApp.Properties.Resources.resources
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\obj\Release\MyWindowsFormsApp.csproj.GenerateResource.cache
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\obj\Release\MyWindowsFormsApp.csproj.CoreCompileInputs.cache
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\obj\Release\MyWindowsFormsApp.exe
+D:\.net\MyWindowsFormsApp\MyWindowsFormsApp\obj\Release\MyWindowsFormsApp.pdb

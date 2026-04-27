@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "A:\\.net\\BunzoApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|a:\\.net\\bunzoapplication\\bunzoapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|solutionrelative:bunzoapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|a:\\.net\\bunzoapplication\\bunzoapplication\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|solutionrelative:bunzoapplication\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|a:\\.net\\bunzoapplication\\bunzoapplication\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|solutionrelative:bunzoapplication\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|a:\\.net\\bunzoapplication\\bunzoapplication\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|solutionrelative:bunzoapplication\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|a:\\.net\\bunzoapplication\\bunzoapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4072299F-32DB-4A45-BABE-5B628CE772CB}|BunzoApplication\\BunzoApplication.csproj|solutionrelative:bunzoapplication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "A:\\.net\\BunzoApplication\\BunzoApplication\\Program.cs",
+              "RelativeDocumentMoniker": "BunzoApplication\\Program.cs",
+              "ToolTip": "A:\\.net\\BunzoApplication\\BunzoApplication\\Program.cs",
+              "RelativeToolTip": "BunzoApplication\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:33:10.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "A:\\.net\\BunzoApplication\\BunzoApplication\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BunzoApplication\\Views\\_ViewStart.cshtml",
+              "ToolTip": "A:\\.net\\BunzoApplication\\BunzoApplication\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "BunzoApplication\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:01:43.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "A:\\.net\\BunzoApplication\\BunzoApplication\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "BunzoApplication\\Views\\_ViewImports.cshtml",
+              "ToolTip": "A:\\.net\\BunzoApplication\\BunzoApplication\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "BunzoApplication\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T08:01:38.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "A:\\.net\\BunzoApplication\\BunzoApplication\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "BunzoApplication\\Models\\ErrorViewModel.cs",
+              "ToolTip": "A:\\.net\\BunzoApplication\\BunzoApplication\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "BunzoApplication\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:01:30.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "A:\\.net\\BunzoApplication\\BunzoApplication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BunzoApplication\\Controllers\\HomeController.cs",
+              "ToolTip": "A:\\.net\\BunzoApplication\\BunzoApplication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BunzoApplication\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:01:23.108Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

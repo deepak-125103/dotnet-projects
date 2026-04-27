@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MyMauiApplication.FourBox"
+             Title="FourBox">
+    <Grid RowDefinitions="*,*" ColumnDefinitions="*,*" RowSpacing="20" ColumnSpacing="20" Padding="20" >
+        <Frame Grid.Row="0" 
+               Grid.Column="0"
+               BackgroundColor="Green"
+               CornerRadius="15">
+               
+            <Label Text="Active Projects"
+                   FontSize="15"
+                   FontAttributes="Bold"
+                   
+                   />
+
+        </Frame>
+
+        <Frame Grid.Row="0" 
+         Grid.Column="1"
+         BackgroundColor="Red"
+         CornerRadius="15">
+
+            <Label Text="Overdue"
+                   FontSize="15"
+                   FontAttributes="Bold"/>
+
+                
+
+        </Frame>
+
+        <Frame Grid.Row="1" 
+         Grid.Column="0"
+         BackgroundColor="Yellow"
+         CornerRadius="15">
+
+            <Label Text="Pending"
+                   FontSize="15"
+                   FontAttributes="Bold"/>
+
+        </Frame>
+
+        <Frame Grid.Row="1" 
+         Grid.Column="1"
+         BackgroundColor="Blue"
+         CornerRadius="15">
+
+            <Label Text="Meeting"
+                   FontSize="15"
+                   FontAttributes="Bold"/>
+
+        </Frame>
+    </Grid>
+</ContentPage>

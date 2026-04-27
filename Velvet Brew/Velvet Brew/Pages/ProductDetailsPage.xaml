@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Velvet_Brew.Pages.ProductDetailsPage"
+             Shell.NavBarIsVisible="False"
+             BackgroundColor="#F5F5F5"
+             >
+    
+    <Grid RowDefinitions="300,*">
+        <Grid Grid.Row="0">
+            <Image x:Name="CoffeeImage" 
+                   Source="cappuccinoooo.png" 
+                   Aspect="AspectFill" 
+                   />
+            
+            <!-- Back Button -->
+            <Border BackgroundColor="White"
+                    WidthRequest="35"
+                    HeightRequest="35"
+                    Margin="20"
+                    HorizontalOptions="Start"
+                    VerticalOptions="Start">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="18"/>
+                </Border.StrokeShape>
+
+                <Image Source="backbg.png"
+                       HeightRequest="16"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"
+                       />
+            </Border>
+
+
+            <BoxView>
+                <BoxView.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                        <GradientStop Color="Transparent" Offset="0.6"/>
+                        <GradientStop Color="#66000000" Offset="1"/>
+                    </LinearGradientBrush>
+                </BoxView.Background>
+            </BoxView>
+
+
+            <Grid Padding="20"
+                  VerticalOptions="End"
+                  ColumnDefinitions="*,Auto">
+                <Label x:Name="CoffeeName" Text="Cappuccino"
+                       FontSize="28"
+                       TextColor="White"
+                       FontAttributes="Bold"/>
+                
+                <!-- Rating Badge-->
+
+                <Border Grid.Column="1"
+                        BackgroundColor="#8D6E63"
+                        Padding="8,3">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="10"/>
+                    </Border.StrokeShape>
+
+                    <HorizontalStackLayout Spacing="3" HorizontalOptions="Center" VerticalOptions="Center">
+                        <Image Source="star.png"/>
+                        <Label Text="4.9"
+                               FontSize="12"
+                               TextColor="White"/>
+                    </HorizontalStackLayout>
+                </Border>
+
+            </Grid>
+
+           
+            
+            <!-- Rating 
+            <Border BackgroundColor="#8D6E63"
+                    Padding="8,3"
+                    HorizontalOptions="End"
+                    VerticalOptions="End"
+                    Margin="15">         
+                
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
+
+                <HorizontalStackLayout Spacing="3">
+                    <Image Source="star.png"
+                           HeightRequest="12"
+                           WidthRequest="12"
+                           />
+                    
+                    <Label Text="4.9"
+                           TextColor="White"
+                           FontSize="12"/>
+                    
+                </HorizontalStackLayout>
+                
+            </Border> -->
+        </Grid>
+
+
+        <Border Grid.Row="1" BackgroundColor="White" Padding="20">
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="30,30,0,0"/>
+            </Border.StrokeShape>
+
+            <ScrollView>
+
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="Coffee Size"
+                           FontSize="20"
+                           FontAttributes="Bold"/>
+
+                    <!-- Size Button -->
+                    <HorizontalStackLayout Spacing="10">
+                        <Border BackgroundColor="#8D6E63" Padding="15,5">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="15"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="Small" TextColor="White"/>
+                        </Border>
+
+                        <Border Stroke="#8D6E63" Padding="15,5">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="15"/>
+                            </Border.StrokeShape>
+                            <Label Text="Medium" TextColor="#8D6E63"/>
+                        </Border>
+
+
+                        <Border Stroke="#8D6E63" Padding="15,5">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="15"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="Large" TextColor="#8D6E63"/>
+                        </Border>
+                    </HorizontalStackLayout>
+
+                    <!-- About -->
+
+                    <Label Text="About"
+                           FontSize="20"
+                    FontAttributes="Bold"/>
+
+                    <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Id ipsum vivams velit lorem amet. Tincidunt cras volutpat aliquam porttitor molestic. Netus neque, habitasse id vulputate proin cras. Neque, vel duis sit vel pellentesque temper. A commodo arcu tortor arcu, elit."
+                    FontSize="13" TextColor="Gray"/>
+
+
+                    <!--Topping Section -->
+
+                    <Label Text="Add Topping (1$)"
+                           FontAttributes="Bold"
+                           FontSize="20"/>
+
+                    <!--Caremal-->
+
+                    <Grid ColumnDefinitions="*,Auto,Auto,Auto"
+                          Padding="0,10">
+
+                        <Label Text="Caraml"
+                               FontSize="18"
+                               VerticalOptions="Center"/>
+
+                        <Border Grid.Column="1"
+                                HeightRequest="26"
+                                WidthRequest="26"
+                                BackgroundColor="#C0895A">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="-"
+                                   TextColor="White"
+                                   FontSize="18"
+                                   HorizontalOptions="Center"
+                                   FontAttributes="Bold"
+                                   VerticalOptions="Center"/>
+                        </Border>
+
+                        <Label Grid.Column="2"
+                               Text="0"
+                               VerticalOptions="Center"
+                               FontAttributes="Bold"
+                               Margin="10,0"/>
+
+                        <Border Grid.Column="3"
+                                HeightRequest="26"
+                                WidthRequest="26"
+                                BackgroundColor="#C0895A">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="+"
+                                   TextColor="White"
+                                   FontSize="18"
+                                   HorizontalOptions="Center"
+                                   FontAttributes="Bold"
+                                   VerticalOptions="Center"/>
+                        </Border>
+                    </Grid>
+                    <BoxView HeightRequest="1" BackgroundColor="#DDDDDD"/>
+
+
+                    <!--Banana-->
+
+                    <Grid ColumnDefinitions="*,Auto,Auto,Auto"
+                          Padding="0,10">
+                        <Label Text="Banana" FontSize="18" VerticalOptions="Center"/>
+
+                        <Border Grid.Column="1"
+                                HeightRequest="26"
+                                WidthRequest="26"
+                                BackgroundColor="#C0895A">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="-"
+                               TextColor="White"
+                               FontSize="18"
+                               HorizontalOptions="Center"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"/>
+                        </Border>
+
+                        <Label Grid.Column="2" Text="0" Margin="10,0" VerticalOptions="Center" FontAttributes="Bold"/>
+
+                        <Border Grid.Column="3"
+                                HeightRequest="26"
+                                WidthRequest="26"
+                                BackgroundColor="#C0895A">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="+"
+                                   TextColor="White"
+                                   FontSize="18"
+                                   HorizontalOptions="Center"
+                                   FontAttributes="Bold"
+                                   VerticalOptions="Center"/>
+                        </Border>
+                    </Grid>
+                    <BoxView HeightRequest="1" BackgroundColor="#DDDDDD"/>
+                    
+                    <!-- Chocolate -->
+
+                    <Grid ColumnDefinitions="*,Auto,Auto,Auto,Auto" Padding="0,10">
+                        <Label Text="Chocolate" FontSize="18" VerticalOptions="Center"/>
+
+                        <Border Grid.Column="1"
+                                HeightRequest="26"
+                                WidthRequest="26"
+                                BackgroundColor="#C0895A">
+
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="-"
+                                   TextColor="White"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"
+                                   FontAttributes="Bold"
+                                   FontSize="18"
+                                   />
+                        </Border>
+
+                        <Label Grid.Column="2"
+                               Text="0"
+                               VerticalOptions="Center"
+                               Margin="10,0"
+                               FontAttributes="Bold"
+                               />
+
+                        <Border Grid.Column="3"
+                                BackgroundColor="#C0895A"
+                                HeightRequest="26"
+                                WidthRequest="26"
+                                >
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="+"
+                                   TextColor="White"
+                                   VerticalOptions="Center"
+                                   HorizontalOptions="Center"
+                                   FontAttributes="Bold"
+                                   FontSize="18"
+                                   />
+                        </Border>
+                    </Grid>
+                    <BoxView BackgroundColor="#DDDDDD" HeightRequest="1"/>
+
+                    <!-- Strwberry -->
+
+                    <Grid ColumnDefinitions="*,Auto,Auto,Auto" Padding="0,10">
+                        <Label VerticalOptions="Center" FontSize="18" Text="Strawberry"/>
+                        
+                        
+                        <Border Grid.Column="1" 
+                                WidthRequest="26"
+                                HeightRequest="26"
+                                BackgroundColor="#C0895A">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="-"
+                                   TextColor="White"
+                                   VerticalOptions="Center"
+                                   HorizontalOptions="Center"
+                                   FontAttributes="Bold"
+                                   FontSize="18"/>
+                        </Border>
+
+                        <Label Grid.Column="2"  Text="0"
+                               VerticalOptions="Center"
+                               FontAttributes="Bold"
+                               Margin="10,0"/>
+
+                        <Border Grid.Column="3"
+                                HeightRequest="26"
+                                WidthRequest="26"
+                                BackgroundColor="#C0895A">
+
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="13"/>
+                            </Border.StrokeShape>
+
+                            <Label Text="+"
+                                   HorizontalOptions="Center"
+                                   VerticalOptions="Center"
+                                   FontAttributes="Bold"
+                                   FontSize="18"
+                                   TextColor="White"/>
+                        </Border>
+
+                    </Grid>
+                    <BoxView BackgroundColor="#DDDDDD" HeightRequest="1"/>
+
+
+                    <Button Text="Add to Cart"
+                            BackgroundColor="Black"
+                            TextColor="White"
+                            HeightRequest="55"
+                            CornerRadius="30"
+                            Margin="0,20"
+                            />
+                </VerticalStackLayout>
+            </ScrollView>
+        </Border>
+    </Grid>
+</ContentPage>

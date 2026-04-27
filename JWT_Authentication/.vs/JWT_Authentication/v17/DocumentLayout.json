@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\JWT_Authentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|d:\\.net\\jwt_authentication\\jwt_authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|solutionrelative:jwt_authentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|d:\\.net\\jwt_authentication\\jwt_authentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|solutionrelative:jwt_authentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|d:\\.net\\jwt_authentication\\jwt_authentication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|solutionrelative:jwt_authentication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|d:\\.net\\jwt_authentication\\jwt_authentication\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|solutionrelative:jwt_authentication\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|d:\\.net\\jwt_authentication\\jwt_authentication\\jwt_authentication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{79216EA6-2129-48F9-BEC4-3E2A5823EAEA}|JWT_Authentication\\JWT_Authentication.csproj|solutionrelative:jwt_authentication\\jwt_authentication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "JWT_Authentication\\Data\\ApplicationUser.cs",
+              "ToolTip": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "JWT_Authentication\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:36:01.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "JWT_Authentication\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "JWT_Authentication\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:26:35.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\Program.cs",
+              "RelativeDocumentMoniker": "JWT_Authentication\\Program.cs",
+              "ToolTip": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\Program.cs",
+              "RelativeToolTip": "JWT_Authentication\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T05:15:42.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JWT_Authentication.csproj",
+              "DocumentMoniker": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\JWT_Authentication.csproj",
+              "RelativeDocumentMoniker": "JWT_Authentication\\JWT_Authentication.csproj",
+              "ToolTip": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\JWT_Authentication.csproj",
+              "RelativeToolTip": "JWT_Authentication\\JWT_Authentication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T10:04:19.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\appsettings.json",
+              "RelativeDocumentMoniker": "JWT_Authentication\\appsettings.json",
+              "ToolTip": "D:\\.net\\JWT_Authentication\\JWT_Authentication\\appsettings.json",
+              "RelativeToolTip": "JWT_Authentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-19T11:04:20.284Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

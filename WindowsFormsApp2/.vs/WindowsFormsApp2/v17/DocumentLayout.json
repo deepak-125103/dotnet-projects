@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.net\\WindowsFormsApp2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83648947-C7A1-45C0-B33E-C7F8C7BBCD99}|WindowsFormsApp2\\WindowsFormsApp2.csproj|D:\\.net\\WindowsFormsApp2\\windowsformsapp2\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{83648947-C7A1-45C0-B33E-C7F8C7BBCD99}|WindowsFormsApp2\\WindowsFormsApp2.csproj|solutionrelative:windowsformsapp2\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Calculator.cs [Design]",
+              "DocumentMoniker": "D:\\.net\\WindowsFormsApp2\\WindowsFormsApp2\\Calculator.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp2\\Calculator.cs",
+              "ToolTip": "D:\\.net\\WindowsFormsApp2\\WindowsFormsApp2\\Calculator.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp2\\Calculator.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T09:00:55.529Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

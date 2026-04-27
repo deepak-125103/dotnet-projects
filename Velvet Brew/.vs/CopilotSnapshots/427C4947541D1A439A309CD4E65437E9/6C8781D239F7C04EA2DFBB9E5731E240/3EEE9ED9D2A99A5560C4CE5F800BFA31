@@ -1,0 +1,25 @@
+﻿using Velvet_Brew.Models;
+using System.Collections.ObjectModel;
+using System.Linq;
+using Microsoft.Maui.ApplicationModel;
+
+namespace Velvet_Brew.Services;
+
+public static class FavouriteService
+{
+    public static ObservableCollection<FoodItem> Favourites { get; } = new();
+
+    public static void Toggle(FoodItem item)
+    {
+        if (item == null) return;
+
+        MainThread.BeginInvokeOnMainThread(() =>
+        {
+            var existing = Favourites.FirstOrDefault(f => f.Id == item.Id);
+            if (existing != null)
+                Favourites.Remove(existing);
+            else
+                Favourites.Add(item);
+        });
+    }
+}

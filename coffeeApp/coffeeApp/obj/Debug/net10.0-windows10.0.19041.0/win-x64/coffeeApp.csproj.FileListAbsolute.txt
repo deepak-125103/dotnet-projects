@@ -1,0 +1,12 @@
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\coffeeApp.csproj.AssemblyReference.cache
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauiimage.inputs
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauifont.inputs
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauisplash.inputs
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauimanifest.stamp
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.i.cs
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.cs
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlTypeInfo.g.cs
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xaml
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xbf
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlSaveStateFile.xml
+D:\.net\coffeeApp\coffeeApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\coffeeApp.GeneratedMSBuildEditorConfig.editorconfig

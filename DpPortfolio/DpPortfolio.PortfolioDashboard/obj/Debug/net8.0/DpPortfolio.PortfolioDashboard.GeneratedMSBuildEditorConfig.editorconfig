@@ -1,0 +1,267 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = DpPortfolio.PortfolioDashboard
+build_property.RootNamespace = DpPortfolio.PortfolioDashboard
+build_property.ProjectDir = D:\.net\DpPortfolio\DpPortfolio.PortfolioDashboard\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\.net\DpPortfolio\DpPortfolio.PortfolioDashboard
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Alerts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBbGVydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Blank.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCbGFuay5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Blog_LIst.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCbG9nX0xJc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Blog_Single.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCbG9nX1NpbmdsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Bug_Issues.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCdWdfSXNzdWVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Bug_Tracker.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCdWdfVHJhY2tlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Buttons.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxCdXR0b25zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Calender.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDYWxlbmRlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Code_Editor.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb2RlX0VkaXRvci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Compose.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDb21wb3NlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Email.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxFbWFpbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Extras.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxFeHRyYXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Fixed_Width.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGaXhlZF9XaWR0aC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Fixed_Width2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGaXhlZF9XaWR0aDIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Fix_Width__NOLeft.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGaXhfV2lkdGhfX05PTGVmdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Form_Layouts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGb3JtX0xheW91dHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Form_Validation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGb3JtX1ZhbGlkYXRpb24uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Form_Wizards.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGb3JtX1dpemFyZHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/General_Forms.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxHZW5lcmFsX0Zvcm1zLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Graphs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxHcmFwaHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Horizontal_Menu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxIb3Jpem9udGFsX01lbnUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Horizontal_Menu2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxIb3Jpem9udGFsX01lbnUyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Icons.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJY29ucy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Invoice.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbnZvaWNlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Layouts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxMYXlvdXRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Leads.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxMZWFkcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Lead_Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxMZWFkX0RldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Maps.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNYXBzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Media_Manager.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNZWRpYV9NYW5hZ2VyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Models.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNb2RlbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/NotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxOb3RGb3VuZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/People_Directory.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQZW9wbGVfRGlyZWN0b3J5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Read.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxSZWFkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Read_Emails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxSZWFkX0VtYWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Search_Results.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTZWFyY2hfUmVzdWx0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Signin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTaWduaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTaWduVXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Slider.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxTbGlkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Tables.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUYWJsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Tabs_Accrodions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUYWJzX0FjY3JvZGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Thanks.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUaGFua3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Time_Line.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUaW1lX0xpbmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Typography.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxUeXBvZ3JhcGh5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/View_Issue.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxWaWV3X0lzc3VlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Widgets.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxXaWRnZXRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/Wysiwyg.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxXeXNpd3lnLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Home/X_Editable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxYX0VkaXRhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/Partials/_Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFBhcnRpYWxzXF9Gb290ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/Partials/_Head.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFBhcnRpYWxzXF9IZWFkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/Partials/_LeftPannel.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFBhcnRpYWxzXF9MZWZ0UGFubmVsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/Partials/_Menu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXFBhcnRpYWxzXF9NZW51LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/_DashboardLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9EYXNoYm9hcmRMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/.net/DpPortfolio/DpPortfolio.PortfolioDashboard/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-u63mvlmk6m

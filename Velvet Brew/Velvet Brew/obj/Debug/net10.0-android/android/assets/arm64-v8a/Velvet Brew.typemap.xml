@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="Velvet Brew" mvid="4303584483314482a65ed0938b12f906">
+  <java-to-managed>
+    <entry java-name="crc64833873e1dfe1b022/MainActivity" managed-name="Velvet_Brew.MainActivity, Velvet Brew" managed-type-token-id="33554445" />
+    <entry java-name="crc64833873e1dfe1b022/MainApplication" managed-name="Velvet_Brew.MainApplication, Velvet Brew" managed-type-token-id="33554446" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64833873e1dfe1b022/MainActivity" managed-name="Velvet_Brew.MainActivity, Velvet Brew" managed-type-token-id="33554445" />
+    <entry java-name="crc64833873e1dfe1b022/MainApplication" managed-name="Velvet_Brew.MainApplication, Velvet Brew" managed-type-token-id="33554446" />
+  </managed-to-java>
+</api>

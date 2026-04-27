@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodels="clr-namespace:Velvet_Brew.ViewModels"
+             xmlns:models="clr-namespace:Velvet_Brew.Models"
+             x:Class="Velvet_Brew.Pages.HomePage"
+             x:DataType="viewmodels:HomeViewModel"
+             NavigationPage.HasNavigationBar="False"
+             Padding="0"
+             BackgroundColor="#F5F5F5">
+
+
+    <Grid RowDefinitions="Auto,*,Auto">
+        <!--Fixed Part-->
+        <VerticalStackLayout Grid.Row="0" Padding="20,0,20,0">
+            <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                <Image 
+                       Source="locationicon.png"
+                       HeightRequest="18"
+                       VerticalOptions="Center"/>
+                <Label Text="Ukraine, Ivono-Frankivsk, Knovaltsya 132"
+                       FontSize="13"
+                       VerticalOptions="Center"
+                       LineBreakMode="TailTruncation"
+                       HorizontalOptions="StartAndExpand"
+                       TextColor="black"
+                       FontAttributes="Bold"/>
+
+                <Image Source="phone.png"
+                       HeightRequest="20"
+                       WidthRequest="20"
+                       HorizontalOptions="End"
+                       VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+            <!--Fixed Part End-->
+
+            <!--Search Bar-->
+            <Border StrokeShape="RoundRectangle 25" BackgroundColor="#EAEAEA" StrokeThickness="0" Margin="5">
+                <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                    <Image Source="search.png" HeightRequest="18" WidthRequest="18" Margin="10" VerticalOptions="Center"/>
+                    <Entry Placeholder="Search..." BackgroundColor="Transparent"  HeightRequest="40" HorizontalOptions="FillAndExpand"/>
+                </HorizontalStackLayout>
+            </Border>
+            <!--Search Bar End-->
+
+           
+        </VerticalStackLayout>
+        <!--Buttons End ============================================================================== -->
+
+        <!--Scrollable Card-->
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="15">
+                <!--Catogary-->
+                <Label Text="Categories" FontSize="25" FontAttributes="Bold" />
+
+                <!--Buttons-->
+                <Grid RowDefinitions="Auto,Auto" ColumnDefinitions="*,*,*" ColumnSpacing="5" RowSpacing="5">
+                    <!--COFFEE Buttons-->
+                    <Frame x:Name="CoffeeBtn" 
+                            Grid.Column="0" 
+                            CornerRadius="25" 
+                            BackgroundColor="#8D6E63"
+                            Padding="10">
+
+
+                        <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                            <Image Source="coffeecup.png" HeightRequest="16"/>
+                            <Label Text="COFFEE" FontSize="12" TextColor="White" FontAttributes="Bold"/>
+                        </HorizontalStackLayout>
+
+
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="TapCoffee_Tapped"/>
+                        </Frame.GestureRecognizers>
+                    </Frame>
+
+
+
+                    <!-- DESSERTS Button -->
+                    <Frame x:Name="DessertBtn" 
+                            Grid.Column="1" 
+                            CornerRadius="25" 
+                            Padding="10" 
+                            BackgroundColor="Transparent" 
+                            BorderColor="#8D6E63">
+
+
+                        <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                            <Image Source="pancake.png" HeightRequest="16"/>
+                            <Label Text="DESSERTS" FontSize="12" TextColor="#8D6E63" FontAttributes="Bold"/>
+                        </HorizontalStackLayout>
+
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="TapCoffee_Tapped"/>
+                        </Frame.GestureRecognizers>
+                    </Frame>
+
+
+
+
+                    <!-- ALCOHOL Button -->
+                    <Frame x:Name="AlcoholBtn" 
+                            Grid.Column="2" 
+                            CornerRadius="25" Padding="10" 
+                            BackgroundColor="Transparent" 
+                            BorderColor="#8D6E63" >
+
+
+                        <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                            <Image Source="alcohol.png" HeightRequest="16"/>
+                            <Label Text="ALCOHOL" FontSize="12" TextColor="#8D6E63" FontAttributes="Bold"/>
+                        </HorizontalStackLayout>
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="TapCoffee_Tapped"/>
+                        </Frame.GestureRecognizers>
+                    </Frame>
+                </Grid>
+
+                <Grid ColumnDefinitions="*,*" ColumnSpacing="5" Margin="0,15,0,15">
+
+                    <Frame x:Name="AlcoholFreebtn" 
+                            Grid.Column="0" 
+                            CornerRadius="25" 
+                            Padding="10" 
+                            BackgroundColor="Transparent"
+                            BorderColor="#8D6E63">
+
+
+                        <HorizontalStackLayout HorizontalOptions="Center"  Spacing="5">
+                            <Image Source="alcoholfree.png" HeightRequest="16"/>
+                            <Label Text="ALCOHOL FREE" FontSize="12" TextColor="#8D6E63" FontAttributes="Bold"/>
+                        </HorizontalStackLayout>
+
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="TapCoffee_Tapped"/>
+                        </Frame.GestureRecognizers>
+                    </Frame>
+
+
+                    <Frame x:Name="Breakfastbtn" 
+                           Grid.Column="1" 
+                           CornerRadius="25" 
+                           Padding="10" 
+                           BackgroundColor="Transparent" 
+                           BorderColor="#8D6E63" >
+                        <HorizontalStackLayout HorizontalOptions="Center" Spacing="5">
+                            <Image Source="breakfast.png" HeightRequest="16"/>
+                            <Label Text="BREAKFAST" FontSize="12" TextColor="#8D6E63" FontAttributes="Bold"/>
+                        </HorizontalStackLayout>
+                    </Frame>
+                </Grid>
+
+                <CollectionView ItemsSource="{Binding FoodItems}">
+
+                    <CollectionView.ItemsLayout>
+                        <GridItemsLayout Orientation="Vertical" Span="2"
+                                 HorizontalItemSpacing="15"
+                                 VerticalItemSpacing="15"/>
+                    </CollectionView.ItemsLayout>
+
+                    <CollectionView.ItemTemplate>
+                        <DataTemplate x:DataType="models:FoodItem">
+
+                            <Border Padding="8"
+                            Background="White"
+                            Stroke="#E5E5E5"
+                            StrokeThickness="1">
+
+                                <Border.StrokeShape>
+                                    <RoundRectangle CornerRadius="20"/>
+                                </Border.StrokeShape>
+
+                                <Border.Shadow>
+                                    <Shadow Brush="Black"
+                                    Opacity="0.1"
+                                    Offset="2,4"
+                                    Radius="10"/>
+                                </Border.Shadow>
+
+                                <Border.GestureRecognizers>
+                                    <TapGestureRecognizer Tapped="OpenProductDetails"/>
+                                </Border.GestureRecognizers>
+
+                                <VerticalStackLayout Spacing="8">
+
+                                    <!-- IMAGE + HEART -->
+                                    <Grid>
+
+                                        <Border StrokeThickness="0">
+                                            <Border.StrokeShape>
+                                                <RoundRectangle CornerRadius="15"/>
+                                            </Border.StrokeShape>
+
+                                            <Image Source="{Binding Image}"
+                                           HeightRequest="120"
+                                           Aspect="AspectFill"/>
+                                        </Border>
+
+                                        <!-- Replace the original <Image Source="heart.png"> block inside the DataTemplate with this -->
+                                        <Image HeightRequest="18"
+                                               WidthRequest="18"
+                                               HorizontalOptions="End"
+                                               VerticalOptions="Start"
+                                               Margin="8">
+
+                                            <Image.Source>
+                                                <FontImageSource
+                                                        Glyph="&#x2665;"
+                                                        Color="{Binding IsFavorite, Converter={StaticResource BoolToColorConverter}}"
+                                                        Size="18" />
+                                            </Image.Source>
+
+                                            <Image.GestureRecognizers>
+                                                <!-- kept unchanged per requirement -->
+                                                <TapGestureRecognizer 
+                                                    x:DataType="{x:Null}"
+                                                    Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.ToggleFavouriteCommand}"
+                                                                      CommandParameter="{Binding .}" />
+                                            </Image.GestureRecognizers>
+
+                                            <!-- keep existing opacity triggers to preserve original visual behaviour -->
+                                            <Image.Triggers>
+                                                <DataTrigger TargetType="Image"
+                                                             Binding="{Binding IsFavorite}"
+                                                             Value="True">
+                                                    <Setter Property="Opacity" Value="1"/>
+                                                </DataTrigger>
+
+                                                <DataTrigger TargetType="Image"
+                                                             Binding="{Binding IsFavorite}"
+                                                             Value="False">
+                                                    <Setter Property="Opacity" Value="0.4"/>
+                                                </DataTrigger>
+                                            </Image.Triggers>
+                                        </Image>
+                                    </Grid>
+
+                                    <!-- NAME -->
+                                    <Label Text="{Binding Name}"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   LineBreakMode="TailTruncation"/>
+
+                                    <!-- SIZE -->
+                                    <HorizontalStackLayout Spacing="6">
+
+                                        <Border Padding="8,3"
+                                        BackgroundColor="#8D6E63">
+                                            <Border.StrokeShape>
+                                                <RoundRectangle CornerRadius="12"/>
+                                            </Border.StrokeShape>
+                                            <Label Text="S" FontSize="10" TextColor="White"/>
+                                        </Border>
+
+                                        <Border Padding="8,3"
+                                        Stroke="#8D6E63"
+                                        StrokeThickness="1">
+                                            <Border.StrokeShape>
+                                                <RoundRectangle CornerRadius="12"/>
+                                            </Border.StrokeShape>
+                                            <Label Text="M" FontSize="10" TextColor="#8D6E63"/>
+                                        </Border>
+
+                                        <Border Padding="8,3"
+                                        Stroke="#8D6E63"
+                                        StrokeThickness="1">
+                                            <Border.StrokeShape>
+                                                <RoundRectangle CornerRadius="12"/>
+                                            </Border.StrokeShape>
+                                            <Label Text="L" FontSize="10" TextColor="#8D6E63"/>
+                                        </Border>
+
+                                    </HorizontalStackLayout>
+
+                                    <!-- PRICE + BUTTON -->
+                                    <Grid ColumnDefinitions="*,Auto">
+
+                                        <Label Text="{Binding Price, StringFormat='${0:F2}'}"
+                                       FontAttributes="Bold"
+                                       VerticalOptions="Center"/>
+
+                                        <Border Grid.Column="1"
+                                        HeightRequest="35"
+                                        WidthRequest="35"
+                                        BackgroundColor="#8D6E63">
+
+                                            <Border.StrokeShape>
+                                                <RoundRectangle CornerRadius="18"/>
+                                            </Border.StrokeShape>
+
+                                            <Label Text="+"
+                                           FontSize="18"
+                                           TextColor="White"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center">
+
+                                                <Label.GestureRecognizers>
+                                                    <TapGestureRecognizer 
+                                                        Command="{Binding Source={RelativeSource AncestorType={x:Type ContentPage}}, Path=BindingContext.QuickAddCommand}"
+                                                        
+                                                        CommandParameter="{Binding .}"/>
+                                                </Label.GestureRecognizers>
+                                            </Label>
+                                        </Border>
+
+                                    </Grid>
+
+                                </VerticalStackLayout>
+
+                            </Border>
+
+                        </DataTemplate>
+                    </CollectionView.ItemTemplate>
+
+                </CollectionView>
+
+            </VerticalStackLayout>
+        </ScrollView>
+        
+        
+        <!-- ===================================================================================================== -->
+        <Grid Grid.Row="2"
+              BackgroundColor="White"
+              ColumnDefinitions="*,*,*,*">
+            
+            <!-- Home -->
+            <VerticalStackLayout HorizontalOptions="Center" Padding="5">
+                <Image Source="home.png"
+                       HeightRequest="22"
+                       />
+                <Label Text="Home"
+                       FontSize="12"
+                       TextColor="#8D6E63"
+                       HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+            <!-- Favourite -->
+            <VerticalStackLayout Grid.Column="1"
+                                 HorizontalOptions="Center" Padding="5">
+
+                <VerticalStackLayout.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="Openfavouritepage"/>
+                </VerticalStackLayout.GestureRecognizers>
+                
+                
+                <Image Source="favourite.png" HeightRequest="22" />
+                <Label Text="Favourite" 
+                       FontSize="12"
+                       TextColor="Gray"
+                       HorizontalOptions="Center"/>
+            </VerticalStackLayout>
+            
+            <!-- CART -->
+            <Grid Grid.Column="2" HorizontalOptions="Center" Padding="5">
+                <VerticalStackLayout Spacing="1">
+
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OpenCartPage"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                    
+                    <Image Source="cart.png"
+                           HeightRequest="22"
+                           
+                           />
+                    <Label Text="Cart"
+                           FontSize="12"
+                           TextColor="Gray"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+                <!-- Badge -->
+                <Border BackgroundColor="#8D6E63"
+                        HeightRequest="15"
+                        WidthRequest="15"
+                        HorizontalOptions="End"
+                        VerticalOptions="Start">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="8"/>
+                    </Border.StrokeShape>
+
+                    <Label Text="3"
+                           FontSize="9"
+                           TextColor="White"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"/>
+
+                </Border>
+            </Grid>
+            <!-- Profile -->
+            <Grid Grid.Column="3" 
+                  Padding="5"
+                  HorizontalOptions="Center">
+                 
+                <VerticalStackLayout Spacing="1">
+                    <VerticalStackLayout.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OpenProfilePage"/>
+                    </VerticalStackLayout.GestureRecognizers>
+                    
+                    <Image Source="profile.png"
+                           HeightRequest="22"/>
+                    <Label Text="Profile" FontSize="12"
+                           TextColor="Gray"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Grid>
+
+        </Grid>
+    </Grid>
+</ContentPage>

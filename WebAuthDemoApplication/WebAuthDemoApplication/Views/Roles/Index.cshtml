@@ -1,0 +1,25 @@
+﻿@model IEnumerable<IdentityRole>
+@using Microsoft.AspNetCore.Identity
+
+@if (TempData["Error"] != null)
+{
+    <div>@TempData["Error"]</div>
+}
+
+<a asp-action="Create">Create Role</a>
+
+<table>
+    <thead><tr><th>Name</th><th>Actions</th></tr></thead>
+    <tbody>
+        @foreach (var r in Model)
+        {
+            <tr>
+                <td>@r.Name</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@r.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@r.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table> 

@@ -1,0 +1,15 @@
+<api>
+  <jcw-types>
+    <type name="MainActivity" package="crc64833873e1dfe1b022" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiAppCompatActivity" partial_assembly_qualified_name="Velvet_Brew.MainActivity, Velvet Brew">
+      <constructors>
+        <constructor name="MainActivity" method="n_.ctor:()V:" jni_signature="()V" managed_parameters="" retval="void" is_dynamically_registered="True" />
+        <constructor name="MainActivity" method="n_.ctor:(I)V:" jni_signature="(I)V" managed_parameters="System.Int32, System.Private.CoreLib" params="int p0" retval="void" is_dynamically_registered="True" super_call="p0" activate_call="p0" />
+      </constructors>
+    </type>
+    <type name="MainApplication" package="crc64833873e1dfe1b022" application_java_class="android.app.Application" mono_runtime_initialization="mono.MonoPackageManager.LoadApplication (context);" extends_type="crc6488302ad6e9e4df1a.MauiApplication" is_application="True" partial_assembly_qualified_name="Velvet_Brew.MainApplication, Velvet Brew" application_constructor="MainApplication" />
+  </jcw-types>
+  <acw-types partial-assembly-name="Velvet Brew" module-name="Velvet Brew.dll">
+    <type assembly-qualified-name="Velvet_Brew.MainActivity, Velvet Brew, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="velvet_brew.MainActivity" java-key="crc64833873e1dfe1b022.MainActivity" managed-key="Velvet_Brew.MainActivity" partial-assembly-qualified-name="Velvet_Brew.MainActivity, Velvet Brew" />
+    <type assembly-qualified-name="Velvet_Brew.MainApplication, Velvet Brew, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" compat-jni-name="velvet_brew.MainApplication" java-key="crc64833873e1dfe1b022.MainApplication" managed-key="Velvet_Brew.MainApplication" partial-assembly-qualified-name="Velvet_Brew.MainApplication, Velvet Brew" />
+  </acw-types>
+</api>
